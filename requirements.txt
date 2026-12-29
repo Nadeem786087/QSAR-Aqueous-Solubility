@@ -1,0 +1,8 @@
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+Pillow==12.0.0
+streamlit==1.51.0
+altair==5.5.0
+rdkit==2025.9.3
