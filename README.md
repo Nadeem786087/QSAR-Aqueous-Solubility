@@ -1,6 +1,6 @@
 # QSAR · aqueous solubility on Delaney ESOL
 
-![Python](https://img.shields.io/badge/Python-3.12-176585) ![Framework](https://img.shields.io/badge/RDKit-2025.09.3-176585) ![License](https://img.shields.io/badge/license-unspecified-526575) [![Checks](https://github.com/Nadeem786087/QSAR-Aqueous-Solubility/actions/workflows/checks.yml/badge.svg)](https://github.com/Nadeem786087/QSAR-Aqueous-Solubility/actions/workflows/checks.yml) [![Explorer](https://img.shields.io/badge/Streamlit-run_locally-087A73)](#run-locally)
+![Python](https://img.shields.io/badge/Python-3.12-176585) ![Framework](https://img.shields.io/badge/RDKit-2025.09.3-176585) ![License](https://img.shields.io/badge/license-unspecified-526575) [![Checks](https://github.com/Nadeem786087/QSAR-Aqueous-Solubility/actions/workflows/checks.yml/badge.svg)](https://github.com/Nadeem786087/QSAR-Aqueous-Solubility/actions/workflows/checks.yml) [![Explorer](https://img.shields.io/badge/Streamlit-live_demo-087A73)](https://qsar-solubility-nadeem.streamlit.app/)
 
 **How well does a model transfer to unseen molecular scaffolds?** This benchmark computes descriptors directly from SMILES, holds out entire scaffold groups and compares fixed regression models. The explorer uses a transparent ridge refit so each displayed estimate can be decomposed into signed contributions.
 
@@ -49,7 +49,7 @@ python run.py
 python -m streamlit run app.py
 ```
 
-The CLI downloads the checksum-pinned CSV. For offline use pass --csv followed by a local copy of delaney-processed.csv. The app runs offline using the committed full-data ridge parameters.
+On a minimal Linux host, install the graphics libraries listed in [packages.txt](packages.txt) for RDKit molecule rendering. Community Cloud reads this file during the build. The CLI downloads the checksum-pinned CSV. For offline use pass --csv followed by a local copy of delaney-processed.csv. The app runs offline using the committed full-data ridge parameters.
 
 The recorded CPU run took 11.4 seconds on the development machine. Timing excludes environment setup and varies by host. [Machine-readable results](metrics.json) include unrounded metrics. The initial local suite passed 4 tests. The badge above tracks the independent GitHub workflow.
 
