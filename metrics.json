@@ -1,0 +1,170 @@
+{
+  "structures": 1117,
+  "scaffolds": 269,
+  "acyclic": 316,
+  "folds": [
+    {
+      "test": 316,
+      "rmse": {
+        "Mean": 2.406570207698089,
+        "Ridge full": 1.2287022353421855,
+        "Ridge selected": 1.0508811193070018,
+        "RBF SVR": 0.9585820580257489,
+        "Random forest": 0.8237623864045032
+      },
+      "selected": [
+        "MolWt",
+        "MolLogP",
+        "NumHDonors",
+        "RingCount",
+        "NumAromaticRings",
+        "HeavyAtomCount",
+        "LabuteASA",
+        "BertzCT"
+      ]
+    },
+    {
+      "test": 253,
+      "rmse": {
+        "Mean": 1.4715532473255382,
+        "Ridge full": 0.8755103045079267,
+        "Ridge selected": 0.8143555681377985,
+        "RBF SVR": 0.926335632637608,
+        "Random forest": 0.7776228721581558
+      },
+      "selected": [
+        "MolWt",
+        "MolLogP",
+        "RingCount",
+        "FractionCSP3",
+        "NumAromaticRings",
+        "HeavyAtomCount",
+        "LabuteASA",
+        "BertzCT"
+      ]
+    },
+    {
+      "test": 183,
+      "rmse": {
+        "Mean": 2.989994135560401,
+        "Ridge full": 1.0034052707686756,
+        "Ridge selected": 1.0798233862335163,
+        "RBF SVR": 0.9339864555166411,
+        "Random forest": 0.9739719700414364
+      },
+      "selected": [
+        "MolWt",
+        "MolLogP",
+        "NumRotatableBonds",
+        "RingCount",
+        "NumAromaticRings",
+        "HeavyAtomCount",
+        "LabuteASA",
+        "BertzCT"
+      ]
+    },
+    {
+      "test": 183,
+      "rmse": {
+        "Mean": 1.8395859728387092,
+        "Ridge full": 1.1247258884974265,
+        "Ridge selected": 1.1189024768687652,
+        "RBF SVR": 1.0062512697706179,
+        "Random forest": 1.0480184375759725
+      },
+      "selected": [
+        "MolWt",
+        "MolLogP",
+        "NumRotatableBonds",
+        "RingCount",
+        "NumAromaticRings",
+        "HeavyAtomCount",
+        "LabuteASA",
+        "BertzCT"
+      ]
+    },
+    {
+      "test": 182,
+      "rmse": {
+        "Mean": 2.189025901640578,
+        "Ridge full": 1.0648572255129405,
+        "Ridge selected": 1.1071411437231253,
+        "RBF SVR": 0.8509092390405003,
+        "Random forest": 0.8241826539990692
+      },
+      "selected": [
+        "MolWt",
+        "MolLogP",
+        "NumRotatableBonds",
+        "RingCount",
+        "NumAromaticRings",
+        "HeavyAtomCount",
+        "LabuteASA",
+        "BertzCT"
+      ]
+    }
+  ],
+  "scores": {
+    "Mean": {
+      "rmse": 2.2200830576569643,
+      "ci": [
+        1.8195032776098607,
+        2.6333452407380142
+      ],
+      "mae": 1.7675045235844284,
+      "r2": -0.12349186323617145
+    },
+    "Ridge full": {
+      "rmse": 1.0759500851694763,
+      "ci": [
+        0.9481144458563447,
+        1.1910598889052628
+      ],
+      "mae": 0.8522224230741269,
+      "r2": 0.7361143738457923
+    },
+    "Ridge selected": {
+      "rmse": 1.0288296110498443,
+      "ci": [
+        0.9402015030929145,
+        1.1648530518057052
+      ],
+      "mae": 0.7942381333486003,
+      "r2": 0.7587216262745904
+    },
+    "RBF SVR": {
+      "rmse": 0.938661671230026,
+      "ci": [
+        0.8670642418256961,
+        1.0040202739803987
+      ],
+      "mae": 0.721734964393861,
+      "r2": 0.799160257767604
+    },
+    "Random forest": {
+      "rmse": 0.8803250598691382,
+      "ci": [
+        0.8141219377672784,
+        1.003824111594483
+      ],
+      "mae": 0.6700950808010915,
+      "r2": 0.8233483834031868
+    }
+  },
+  "permutation": {
+    "MolWt": 0.04244314725251961,
+    "MolLogP": 1.5280302542639261,
+    "TPSA": 0.0,
+    "NumHDonors": 0.0005924032379898581,
+    "NumHAcceptors": 0.0,
+    "NumRotatableBonds": 0.0023486434961562707,
+    "RingCount": 0.004340477376885263,
+    "FractionCSP3": 0.0014278526064912932,
+    "NumAromaticRings": 0.001269665244774134,
+    "HeavyAtomCount": 0.0008360454281388164,
+    "LabuteASA": 0.014643891249010938,
+    "BertzCT": 0.10955612945473425
+  },
+  "rows": 1128,
+  "seconds": 11.417756467000004
+}
